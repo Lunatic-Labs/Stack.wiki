@@ -1,8 +1,8 @@
-** The Problem:**
+**The Problem:**
 
 The problem of creating and implementing a Stack data structure in C++ was solved during this project. This project also uses the stack to convert an infix equation to a postfix equation. This also uses the stack to validate XML code files to tell whether their syntax has an error in it or not. Lastly, this project also implements a logger to log all of the outputs of the XML validation file or the InfixToPostfix file to the console.
 
-** The Features:**
+**The Features:**
 
 The way I went about solving this project was by first creating a list of everything I needed to implement in my code. Then I started with an LStack.hpp file which contains all of my functions that the Stack will incorporate. Once I listed the functions I needed I created an LStack.cpp which contains all of my code for creating the functionalities of the stack.
 
