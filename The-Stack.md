@@ -8,15 +8,15 @@ The way I went about solving this project was by first creating a list of everyt
 
 **The Functionalities:**
 
-LStack() - this initializes the stack
-~LStack() - this will destory the stack
-Size() - this tells me the size of my stack
-Push() - this pushes items onto the stack
-Pop() - this will pull items off the stack
-Top() - this will tell me the item at the top of the stack
-IsEmpty() - tells whether the stack is empty or not
-PrettyPrint() - this will print this stack out neatly
-IsOdd() - this tells us whether a number is odd or not
+* LStack() - this initializes the stack
+* ~LStack() - this will destory the stack
+* Size() - this tells me the size of my stack
+* Push() - this pushes items onto the stack
+* Pop() - this will pull items off the stack
+* Top() - this will tell me the item at the top of the stack
+* IsEmpty() - tells whether the stack is empty or not
+* PrettyPrint() - this will print this stack out neatly
+* IsOdd() - this tells us whether a number is odd or not
 
 **Description:**
 If the user runs the InfixToPostfix.cpp file they will be prompted to input an infix equation and the program will output the total of the numbers in the equation added up and the postfix notation of the equation.
